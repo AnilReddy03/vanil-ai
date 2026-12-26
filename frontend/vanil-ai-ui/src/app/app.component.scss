@@ -1186,3 +1186,214 @@ img,
 textarea {
   max-width: 100%;
 }
+
+
+/* =========================================
+   VANIL AI - MOBILE FULL NAVIGATION
+   Show all navigation names, icons and history
+========================================= */
+
+@media (max-width: 760px) {
+
+  .app-layout {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+
+  /* Full-width mobile sidebar */
+  .sidebar {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    border-right: none;
+    border-bottom: 1px solid #263149;
+  }
+
+  /* Brand */
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin: 0;
+  }
+
+  .brand > span {
+    display: inline;
+    font-size: 19px;
+  }
+
+  .brand-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+  }
+
+  /* New Chat */
+  .new-chat {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 13px 16px;
+    text-align: left;
+  }
+
+  /* Workspace navigation */
+  .nav-section:not(.history) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 7px;
+    width: 100%;
+    margin: 0;
+  }
+
+  .section-label {
+    display: block;
+    grid-column: 1 / -1;
+    margin: 0 0 5px 4px;
+  }
+
+  .nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    width: 100%;
+    height: auto;
+    min-height: 43px;
+    padding: 10px;
+    margin: 0;
+    font-size: 13px;
+    border-radius: 8px;
+  }
+
+  .nav-item span {
+    display: inline;
+    white-space: nowrap;
+  }
+
+  .nav-item.active {
+    border-left: 3px solid #8073ff;
+  }
+
+  /* Recent Chats */
+  .history {
+    display: block;
+    width: 100%;
+    max-height: 180px;
+    overflow-y: auto;
+    margin: 0;
+    padding-top: 12px;
+    border-top: 1px solid #29334b;
+  }
+
+  .history .section-label {
+    display: block;
+  }
+
+  .history-item {
+    display: flex;
+    width: 100%;
+    min-height: 38px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 9px 10px;
+    font-size: 12px;
+  }
+
+  .history-title {
+    display: block;
+    min-width: 0;
+  }
+
+  .delete-chat {
+    opacity: 1;
+    flex-shrink: 0;
+  }
+
+  .empty-history {
+    display: block;
+  }
+
+  /* Profile */
+  .sidebar-bottom {
+    display: block;
+    margin-top: 0;
+    padding-top: 12px;
+  }
+
+  .profile {
+    display: flex;
+    align-items: center;
+  }
+
+  .profile > div:not(.avatar) {
+    display: block;
+  }
+
+  .profile-menu {
+    display: inline;
+  }
+
+  /* Main workspace */
+  .main-content {
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+    flex: 1;
+  }
+
+  .topbar {
+    width: 100%;
+    padding: 0 14px;
+  }
+
+  .welcome-area {
+    width: 100%;
+    padding: 35px 18px 20px;
+  }
+
+  .suggestions {
+    grid-template-columns: 1fr;
+  }
+
+  .composer-area {
+    width: calc(100% - 28px);
+  }
+
+  .conversation-area {
+    width: calc(100% - 28px);
+  }
+}
+
+/* Small phones */
+@media (max-width: 380px) {
+
+  .sidebar {
+    padding: 12px;
+  }
+
+  .nav-section:not(.history) {
+    gap: 5px;
+  }
+
+  .nav-item {
+    gap: 7px;
+    padding: 9px 7px;
+    font-size: 12px;
+  }
+
+  .brand > span {
+    font-size: 17px;
+  }
+}
+
