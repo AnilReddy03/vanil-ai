@@ -3,10 +3,30 @@ spring:
     name: vanil-ai-backend
 
 server:
+  address: ${SERVER_ADDRESS:127.0.0.1}
   port: 8080
+  tomcat:
+    max-swallow-size: 64KB
+  error:
+    include-message: never
+    include-stacktrace: never
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
 
 vanil:
+  security:
+    api-key: ${VANIL_API_KEY:}
   ai:
+    max-concurrent-requests: ${VANIL_MAX_CONCURRENT_REQUESTS:1}
     ollama:
-      base-url: http://localhost:11434
-      model: qwen2.5:3b
+      base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+      model: ${OLLAMA_MODEL:qwen2.5:3b}
+      connect-timeout-ms: ${OLLAMA_CONNECT_TIMEOUT_MS:5000}
+      read-timeout-ms: ${OLLAMA_READ_TIMEOUT_MS:60000}

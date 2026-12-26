@@ -40,3 +40,8 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# Cloudflare Wrangler local state & secrets
+.dev.vars
+.dev.vars.*
+.wrangler/
