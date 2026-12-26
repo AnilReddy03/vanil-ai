@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: vanil-ai-backend
+
+server:
+  port: 8080
+
+vanil:
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      model: qwen2.5:3b

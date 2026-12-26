@@ -1,0 +1,29 @@
+# Node / Angular
+node_modules/
+.angular/
+dist/
+coverage/
+
+# Java / Maven
+target/
+*.class
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+logs/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+
+# OS
+.DS_Store
+Thumbs.db
