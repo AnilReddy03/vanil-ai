@@ -790,3 +790,399 @@ button {
   cursor: pointer;
 }
 
+
+/* =========================================
+   VANIL AI - MOBILE RESPONSIVE IMPROVEMENTS
+   ========================================= */
+
+/* Tablet */
+@media (max-width: 760px) {
+
+  .app-layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  /* Compact horizontal mobile navigation */
+  .sidebar {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    padding: 10px 14px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    border-right: 0;
+    border-bottom: 1px solid #263149;
+  }
+
+  .brand {
+    margin: 0;
+    gap: 0;
+    flex-shrink: 0;
+  }
+
+  .brand-icon {
+    width: 38px;
+    height: 38px;
+    font-size: 23px;
+  }
+
+  .brand > span {
+    display: none;
+  }
+
+  .new-chat {
+    display: none;
+  }
+
+  .nav-section {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 0;
+    min-width: 0;
+  }
+
+  .section-label {
+    display: none;
+  }
+
+  .nav-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    margin: 0;
+    font-size: 17px;
+    flex-shrink: 0;
+  }
+
+  .nav-item span {
+    display: none;
+  }
+
+  .nav-item.active {
+    border-left: 0;
+    border-radius: 10px;
+    background: #252b4c;
+  }
+
+  .history,
+  .sidebar-bottom {
+    display: none;
+  }
+
+  /* Main content */
+  .main-content {
+    width: 100%;
+    min-width: 0;
+    min-height: calc(100vh - 60px);
+    min-height: calc(100dvh - 60px);
+  }
+
+  /* Header */
+  .topbar {
+    width: 100%;
+    height: 58px;
+    min-height: 58px;
+    padding: 0 15px;
+    gap: 8px;
+  }
+
+  .breadcrumb {
+    font-size: 12px;
+    min-width: 0;
+  }
+
+  .top-actions {
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .connection {
+    font-size: 0;
+    padding: 8px;
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+  }
+
+  .connection i {
+    margin: 0;
+    width: 8px;
+    height: 8px;
+  }
+
+  .icon-button {
+    font-size: 19px;
+    width: 32px;
+    height: 34px;
+  }
+
+  /* Welcome section */
+  .welcome-area {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 35px 20px 20px;
+  }
+
+  .welcome-icon {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 20px;
+    font-size: 32px;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    line-height: 1.6;
+  }
+
+  .welcome-area h1 {
+    font-size: clamp(29px, 7vw, 38px);
+    letter-spacing: -1.2px;
+    line-height: 1.2;
+    margin: 17px 0 14px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 27px;
+  }
+
+  /* Feature cards */
+  .suggestions {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .suggestion-card {
+    width: 100%;
+    min-height: 115px;
+    padding: 17px;
+    gap: 7px;
+  }
+
+  .suggestion-card strong {
+    font-size: 15px;
+  }
+
+  .suggestion-card small {
+    font-size: 12px;
+  }
+
+  /* Chat composer */
+  .composer-area {
+    width: calc(100% - 30px);
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 10px 0 15px;
+  }
+
+  .chat-box {
+    padding: 12px;
+    border-radius: 13px;
+  }
+
+  .chat-box textarea {
+    min-height: 60px;
+    max-height: 140px;
+    resize: vertical;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .chat-toolbar {
+    gap: 8px;
+  }
+
+  .chat-tools {
+    gap: 8px;
+    font-size: 10px;
+    flex-wrap: wrap;
+  }
+
+  .chat-tools button {
+    width: 32px;
+    height: 32px;
+  }
+
+  .send-button {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+  }
+
+  .privacy-note {
+    font-size: 9px;
+    line-height: 1.5;
+    margin-top: 12px;
+  }
+
+  /* Conversation */
+  .conversation-area {
+    width: calc(100% - 24px);
+    max-width: 700px;
+    margin: 18px auto;
+    padding: 8px 2px;
+    gap: 20px;
+  }
+
+  .message-row {
+    gap: 9px;
+  }
+
+  .message-avatar {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    border-radius: 10px;
+  }
+
+  .message-content {
+    max-width: calc(100% - 42px);
+    min-width: 0;
+  }
+
+  .message-bubble {
+    font-size: 13px;
+    line-height: 1.65;
+    padding: 12px;
+  }
+
+  .footer {
+    padding: 16px 10px;
+    font-size: 9px;
+  }
+}
+
+/* Small mobile phones */
+@media (max-width: 480px) {
+
+  .sidebar {
+    padding: 9px 10px;
+    gap: 5px;
+  }
+
+  .brand-icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 10px;
+  }
+
+  .nav-section {
+    gap: 2px;
+  }
+
+  .nav-item {
+    width: 34px;
+    height: 36px;
+    font-size: 15px;
+  }
+
+  .topbar {
+    padding: 0 11px;
+  }
+
+  .breadcrumb {
+    font-size: 11px;
+  }
+
+  .top-actions {
+    gap: 4px;
+  }
+
+  .connection {
+    width: 29px;
+    height: 29px;
+  }
+
+  .icon-button {
+    width: 29px;
+    font-size: 17px;
+  }
+
+  .welcome-area {
+    padding: 30px 16px 15px;
+  }
+
+  .welcome-area h1 {
+    font-size: 30px;
+  }
+
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.2px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+  }
+
+  .suggestion-card {
+    min-height: 108px;
+    padding: 15px;
+  }
+
+  .composer-area {
+    width: calc(100% - 24px);
+  }
+
+  .chat-box {
+    padding: 10px;
+  }
+
+  .chat-tools {
+    gap: 6px;
+  }
+}
+
+/* Extra small phones */
+@media (max-width: 360px) {
+
+  .nav-item {
+    width: 30px;
+  }
+
+  .breadcrumb {
+    font-size: 10px;
+  }
+
+  .welcome-area h1 {
+    font-size: 27px;
+  }
+
+  .top-actions {
+    gap: 2px;
+  }
+
+  .chat-tools {
+    font-size: 9px;
+  }
+}
+
+/* Prevent horizontal overflow */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img,
+textarea {
+  max-width: 100%;
+}
